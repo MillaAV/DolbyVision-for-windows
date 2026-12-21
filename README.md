@@ -1,6 +1,6 @@
 # Dolby Vision Playback on Windows 11
 
-Dolby Vision Profile Toolkit is an unofficial Windows 11 x64 beta for Dolby Vision playback in Microsoft Media Player, Movies & TV, and Microsoft Photos. It integrates with the Windows Media Foundation playback pipeline. It is not a standalone player or a video converter, and it does not re-encode your video files.
+Dolby Vision Profile Toolkit for Dolby Vision playback in Microsoft Media Player, Movies & TV, and Microsoft Photos. It integrates with the Windows Media Foundation playback pipeline. It is not a standalone player or a video converter, and it does not re-encode your video files.
 
 [Download the Windows beta](https://github.com/MillaAV/DolbyVision-Profile-Toolkit/releases/latest) · [Technical guide](docs/guide.md) · [Report a playback issue](https://github.com/MillaAV/DolbyVision-Profile-Toolkit/issues)
 
@@ -8,8 +8,7 @@ Dolby Vision Profile Toolkit is an unofficial Windows 11 x64 beta for Dolby Visi
 
 | Dolby Vision profile | Beta status |
 | --- | --- |
-| Profile 5 (P5), Profile 7 MEL, Profile 8 (P8) | Playback integration included |
-| Profile 7 FEL (Full Enhancement Layer) | Experimental GPU-assisted enhancement layer reconstruction |
+| Profile 5 (P5), Profile 7 MEL, Profile 7 MEL, Profile 8 (P8) | Playback integration included |
 | Profile 9 (P9) | In scope; end-to-end playback not fully validated |
 
 Microsoft Media Player, Movies & TV, and Microsoft Photos have integration. MPC-HC, PotPlayer, and Energy Media Player are still in development.
@@ -25,5 +24,3 @@ Use `DISABLE.cmd` to turn off automatic integration or `UNINSTALL.cmd` to remove
 ## Does this enable native Dolby Vision on Windows?
 
 The toolkit uses Windows' Media Foundation pipeline and available Dolby Vision components, rather than converting your files to HDR10. It does not add Dolby Vision capability to a display. Actual Dolby Vision output depends on your display, GPU, drivers, codecs, and player. A detected profile or active hook in the logs is not proof of Dolby Vision output or reference-accurate FEL playback.
-
-Independent public beta, not affiliated with or certified by Dolby Laboratories or Microsoft.
