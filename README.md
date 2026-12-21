@@ -1,21 +1,22 @@
 # Dolby Vision Playback on Windows 11
 
-Dolby Vision Profile Toolkit for Dolby Vision playback in Microsoft Media Player, Movies & TV, and Microsoft Photos. It integrates with the Windows Media Foundation playback pipeline. It is not a standalone player or a video converter, and it does not re-encode your video files.
+Dolby Vision Profile Toolkit adds Dolby Vision playback integration to built-in Windows 11 apps: Microsoft Media Player, Movies & TV, and Microsoft Photos. No third-party player is required. For Profile 7 FEL, the toolkit uses GPU-assisted Full Enhancement Layer reconstruction in the Media Foundation playback pipeline. It is not a system-wide codec or a video converter, and it does not re-encode your files.
 
-[Download the Windows beta](https://github.com/MillaAV/DolbyVision-Profile-Toolkit/releases/latest) · [Technical guide](docs/guide.md) · [Report a playback issue](https://github.com/MillaAV/DolbyVision-Profile-Toolkit/issues)
+[Download for Windows](https://github.com/MillaAV/DolbyVision-Profile-Toolkit/releases/latest) · [Technical guide](docs/guide.md) · [Report a playback issue](https://github.com/MillaAV/DolbyVision-Profile-Toolkit/issues)
 
 ## Profiles and player compatibility
 
-| Dolby Vision profile | Beta status |
+| Dolby Vision profile | Status |
 | --- | --- |
-| Profile 5 (P5), Profile 7 MEL, Profile 7 MEL, Profile 8 (P8) | Playback integration included |
+| Profile 5 (P5), Profile 7 MEL, Profile 8 (P8) | Playback integration included |
+| Profile 7 FEL (Full Enhancement Layer) | GPU-assisted enhancement layer reconstruction |
 | Profile 9 (P9) | In scope; end-to-end playback not fully validated |
 
 Microsoft Media Player, Movies & TV, and Microsoft Photos have integration. MPC-HC, PotPlayer, and Energy Media Player are still in development.
 
 ## Install and test playback
 
-1. Download the beta archive from [GitHub Releases](https://github.com/MillaAV/DolbyVision-Profile-Toolkit/releases/latest) and extract it.
+1. Download the release archive from [GitHub Releases](https://github.com/MillaAV/DolbyVision-Profile-Toolkit/releases/latest) and extract it.
 2. Run `INSTALL.cmd` and approve the Windows administrator prompt. Depending on your PC, HEVC Video Extensions and compatible Dolby Vision components may be needed.
 3. Play a Dolby Vision video in a supported app and run `CHECK-DOLBY-VISION.cmd` to see the profile and processing reported by the toolkit.
 

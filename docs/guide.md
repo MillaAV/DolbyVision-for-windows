@@ -1,12 +1,12 @@
 # Dolby Vision Profile Toolkit: technical guide
 
-[Back to the README](../README.md) · [Download the beta](https://github.com/MillaAV/DolbyVision-Profile-Toolkit/releases/latest)
+[Back to the README](../README.md) · [Download for Windows](https://github.com/MillaAV/DolbyVision-Profile-Toolkit/releases/latest)
 
-**Experimental Dolby Vision playback support for Windows media players**
+**Dolby Vision playback in built-in Windows media players**
 
-DolbyVision Profile Toolkit project designed to extend Dolby Vision playback capabilities in Windows applications using Microsoft Media Foundation, Movies&Tv..
+Dolby Vision Profile Toolkit extends playback in supported Windows apps through Microsoft Media Foundation.
 
-The toolkit focuses on Dolby Vision profile detection, HEVC decoding integration, RPU metadata processing, experimental Profile 7 Enhancement Layer reconstruction, and GPU-assisted video processing.
+The toolkit focuses on Dolby Vision profile detection, HEVC decoding integration, RPU metadata processing, Profile 7 Enhancement Layer reconstruction, and GPU-assisted video processing.
 
 **Platform:** Windows 11 (x64)
 
@@ -23,7 +23,7 @@ DolbyVision Profile Toolkit attempts to extend these capabilities through runtim
 The project provides:
 
 - Dolby Vision profile recognition and playback integration.
-- Experimental support for Dolby Vision Profile 7, including MEL and FEL.
+- Dolby Vision Profile 7 processing, including MEL and FEL.
 - GPU-assisted processing using Direct3D 11.
 - Integration with multiple Microsoft Media Foundation-based players.
 - Automatic background attachment of the playback hook.
@@ -37,13 +37,13 @@ The toolkit is not a video converter, an encoder, or a standalone media player.
 
 ## 2. Dolby Vision profiles
 
-| Profile | Description | Beta status |
+| Profile | Description | Status |
 |---|---|---|
 | **Profile 5 (P5)** | Single-layer Dolby Vision | Integration included |
 | **Profile 7 MEL** | Base Layer + Minimal Enhancement Layer + RPU | Integration included |
 | **Profile 7 FEL** | Base Layer + Full Enhancement Layer + RPU | GPU reconstruction |
 | **Profile 8 (P8)** | HDR-compatible single-layer Dolby Vision | Integration included |
-| **Profile 9 (P9)** | Dolby Vision profile based on an AVC video stream | Integration included |
+| **Profile 9 (P9)** | Dolby Vision profile based on an AVC video stream | End-to-end playback not fully validated |
 
 ### Profile 5
 
@@ -55,11 +55,9 @@ The toolkit integrates with the available Windows Dolby Vision playback componen
 
 Profile 7 MEL contains a Base Layer, Dolby Vision metadata, and a Minimal Enhancement Layer.
 
-The toolkit detects Profile 7 streams and provides an experimental processing path for Profile 7 content.
+The toolkit detects Profile 7 streams and provides a processing path for Profile 7 content.
 
 ### Profile 7 FEL
-
-Profile 7 FEL is one of the project's primary experimental features.
 
 A Profile 7 FEL stream contains three major components:
 
@@ -131,7 +129,7 @@ HEVC / Dolby Vision decoding
         +---- RPU metadata
         |
         v
-Experimental synchronization and processing
+Frame synchronization and processing
         |
         v
 Direct3D 11 GPU processing
@@ -155,12 +153,12 @@ For Profile 7 streams, the toolkit attempts to:
 1. Identify the Enhancement Layer and RPU data.
 2. Decode the Enhancement Layer using an available HEVC decoder.
 3. Synchronize Base Layer, Enhancement Layer, and metadata using timestamps.
-4. Process the matched frame data using the experimental reconstruction pipeline.
+4. Process the matched frame data using the reconstruction pipeline.
 5. Submit the resulting frames to the video output path.
 
 ### GPU processing
 
-The project uses Direct3D 11 compute shaders for its experimental enhancement processing.
+The project uses Direct3D 11 compute shaders for its enhancement processing.
 
 The implementation includes GPU frame processing, timestamp-based pairing, and runtime diagnostics.
 
@@ -170,7 +168,7 @@ Correct frame synchronization is essential for Profile 7 FEL.
 
 The project includes logic for matching enhancement data with the corresponding Base Layer and for resetting processing state after seeking or decoder flush operations.
 
-Some synchronization and initialization issues may remain in the beta.
+Synchronization and initialization issues may still occur.
 
 ---
 
