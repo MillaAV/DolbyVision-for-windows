@@ -1,8 +1,8 @@
-# Dolby Vision Profile Toolkit for Windows 11
+# Dolby Vision Playback on Windows 11
 
 Dolby Vision Profile Toolkit is an unofficial Windows 11 x64 beta for Dolby Vision playback in Microsoft Media Player, Movies & TV, and Microsoft Photos. It integrates with the Windows Media Foundation playback pipeline. It is not a standalone player or a video converter, and it does not re-encode your video files.
 
-[Download the Windows beta](https://github.com/MillaAV/DolbyVision-Profile-Toolkit/releases/latest) · [Technical guide](docs/guide.md) · [Report a playback issue](https://github.com/MillaAV/DolbyVision-Profile-Toolkit/issues) · [По-русски](docs/README.ru.md)
+[Download the Windows beta](https://github.com/MillaAV/DolbyVision-Profile-Toolkit/releases/latest) · [Technical guide](docs/guide.md) · [Report a playback issue](https://github.com/MillaAV/DolbyVision-Profile-Toolkit/issues)
 
 ## Profiles and player compatibility
 
