@@ -4,15 +4,11 @@
 
 **Experimental Dolby Vision playback support for Windows media players**
 
-DolbyVision Profile Toolkit is an independent, project designed to extend Dolby Vision playback capabilities in Windows applications using Microsoft Media Foundation, Movies&Tv..
+DolbyVision Profile Toolkit project designed to extend Dolby Vision playback capabilities in Windows applications using Microsoft Media Foundation, Movies&Tv..
 
 The toolkit focuses on Dolby Vision profile detection, HEVC decoding integration, RPU metadata processing, experimental Profile 7 Enhancement Layer reconstruction, and GPU-assisted video processing.
 
 **Platform:** Windows 11 (x64)
-**Status:** Experimental Public Beta
-
-> [!WARNING]
-> This is beta software. Dolby Vision activation, player compatibility, and Profile 7 FEL reconstruction are still experimental. Successful profile detection does not necessarily guarantee reference-accurate playback.
 
 ---
 
@@ -45,7 +41,7 @@ The toolkit is not a video converter, an encoder, or a standalone media player.
 |---|---|---|
 | **Profile 5 (P5)** | Single-layer Dolby Vision | Integration included |
 | **Profile 7 MEL** | Base Layer + Minimal Enhancement Layer + RPU | Integration included |
-| **Profile 7 FEL** | Base Layer + Full Enhancement Layer + RPU | Experimental GPU reconstruction |
+| **Profile 7 FEL** | Base Layer + Full Enhancement Layer + RPU | GPU reconstruction |
 | **Profile 8 (P8)** | HDR-compatible single-layer Dolby Vision | Integration included |
 | **Profile 9 (P9)** | Dolby Vision profile based on an AVC video stream | Integration included |
 
@@ -265,7 +261,7 @@ When active:
 
 | Left half | Right half |
 |---|---|
-| HDR10 Base Layer processing | Dolby Vision processing with experimental FEL enhancement |
+| HDR10 Base Layer processing | Dolby Vision processing with FEL enhancement |
 
 Enable the comparison:
 
@@ -392,10 +388,6 @@ Dolby Vision availability depends on the operating system, drivers, display capa
 
 Runtime logs cannot fully validate displayed colors, brightness, panel-specific Dolby Vision processing, or the correctness of every output pixel.
 
-### Installation and removal
-
-Automatic dependency installation, background integration, and uninstallation require further testing across clean Windows installations.
-
 ---
 ## 12. Reporting bugs
 
@@ -413,14 +405,7 @@ Please include:
 For Profile 7 problems, please also mention whether the issue concerns profile detection, missing Enhancement Layer information, synchronization, GPU processing, or displayed image quality.
 
 ---
-## 13. Development status
 
-The project is under active experimental development.
-
-Current priorities include improving automatic player initialization, validating profile-specific behavior, increasing FEL reconstruction reliability, and expanding verified compatibility.
-<br>
-<br>
-<br>
 ## Why does a Command Prompt window appear when Windows starts?
 
 > [!NOTE]
@@ -441,13 +426,3 @@ This allows the toolkit to automatically attach its playback components when a s
 Run `DISABLE.cmd` to disable the toolkit's automatic integration, or `UNINSTALL.cmd` to remove the toolkit.
 
 We are working toward a completely silent startup experience in future releases.
-<br>
-<br>
-<br>
->Disclaimer
->
->DolbyVision Profile Toolkit is an independent, unofficial software project.
->
->It is not affiliated with, sponsored by, endorsed by, or certified by Dolby Laboratories or Microsoft Corporation.
->
->Dolby, Dolby Vision, and related marks are trademarks of Dolby Laboratories. Windows and Microsoft are trademarks of Microsoft Corporation.
